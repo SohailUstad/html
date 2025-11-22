@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    box-sizing: border-box;
+    /* background-image: url("bg.jpg");
+    background-size: cover; */
+    background-repeat: no-repeat;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.left {
+    flex: 1 1 20%;
+    overflow: auto;
+}
+.party{
+    padding: 10px;
+    border-bottom: 1px solid gray;
+    font-size: 20px;
+}
+.party.active{
+    background-color: burlywood;
+    color: black;
+    font-weight: bolder;
+}
+
+.right {
+    flex: 2 1 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    flex: 1 1 auto;
+    padding: 10px;
+    border-bottom: 1px solid gray;
+    border-left: 1px solid gray;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.chat-header h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.chat-area {
+    flex: 2 1 90%;
+    overflow: auto;
+    padding: 10px;
+    font-size: 20px;
+    border-left: 1px solid gray;
+}
+
+.chat-input-container {
+    border-top: 1px solid gray;
+    flex: 3 1 10%;
+    padding: 10px;
+    border-left: 1px solid gray;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+li{
+    margin: 50px auto;
+}
+
+.transaction {
+    margin: 10px auto;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.transaction.in {
+    justify-content: left;
+}
+
+.amount {
+    padding: 5px;
+    border-radius: 5px;
+    background-color: bisque;
+    color: black;
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+.transaction.in .amount{
+    background-color: green;
+    color: white;
+}
+
+.transaction.out .amount{
+    background-color: red;
+    color: white;
+}
+
+.transaction.out {
+    justify-content: right;
+    flex-direction: row-reverse;
+}
+
+.time {
+    padding: 5px;
+    background-color: brown;
+    border-radius: 5px;
+    color: white;
+}
+
+.tag {
+    background-color: springgreen;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.particulars{
+    flex-basis: 100%;
+}
+
+.transaction.in .particulars{
+    text-align: left;
+}
+
+.transaction.out .particulars{
+    text-align: right;
+}
+
+.enter-amount {
+    flex: 1 1 10%;
+}
+
+.enter-desc {
+    flex: 2 1 70%;
+}
+
+.actions{
+    flex: 2 1 20%;
+}
+
+.enter-amount input,
+.enter-desc input {
+    font-size: 25px;
+    padding: 5px;
+}
+.enter-amount input{
+    text-align: right;
+}
+
+.actions button{
+    font-size: 25px;
+    padding: 5px;
+}
+.enter-desc input {
+    width: 100%;
+}
+/*---------------------------*/
